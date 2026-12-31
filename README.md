@@ -40,9 +40,11 @@ Then open a folder, connect an AI and ask for something. You can check your down
 - **The last word.** By default, changes wait for your approval, new commands ask first, and you can go back to an earlier point.
 - **The bill.** The cost of each answer, and a monthly limit you choose.
 - **Your choice of AI.** Claude Code, Codex, or a key from Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Groq or OpenRouter.
-- **Bob.** Leave him alone for a minute and he draws his sword.
+- **Bob.** Leave the app alone for a minute and he draws his sword.
 
 Claude Code and Codex follow their own settings, and can write to your files without a review.
+
+<p align="center"><img src="media/bob.webp" width="440" alt="Bob, a small blue samurai, slices the words bug, 404, null and NaN"><br><sub>Bob, one minute after you stop typing.</sub></p>
 
 ## Just here for the samurai?
 
