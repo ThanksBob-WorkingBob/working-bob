@@ -1,0 +1,4 @@
+node_modules
+*.tgz
+x.html
+media/logo.png

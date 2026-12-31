@@ -1,0 +1,12 @@
+{
+  "name": "bob-samurai",
+  "version": "0.1.0",
+  "description": "A tiny samurai slices bugs in your terminal while your command runs.",
+  "type": "module",
+  "bin": { "bob": "bin/bob.js" },
+  "files": ["bin", "ARTWORK.md"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["terminal", "cli", "animation", "samurai", "test-runner", "ascii-art"],
+  "license": "SEE LICENSE IN README.md"
+}

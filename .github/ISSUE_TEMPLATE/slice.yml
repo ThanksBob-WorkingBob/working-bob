@@ -1,0 +1,11 @@
+name: Something to slice
+description: A word Bob should cut in half
+labels: [slice]
+body:
+  - type: input
+    id: word
+    attributes: { label: The word, placeholder: undefined }
+    validations: { required: true }
+  - type: input
+    id: why
+    attributes: { label: "What did it do to you?" }

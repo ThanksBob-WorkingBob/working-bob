@@ -1,0 +1,15 @@
+name: Bug
+description: Something is broken
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes: { label: "Where?", options: [Working Bob for Windows, Working Bob for Linux, The bob command] }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version, description: "In the app: Settings, About. For the command: bob --version" }
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "What you did, what you expected, what you got. This page is public: leave out keys and private code." }
+    validations: { required: true }
