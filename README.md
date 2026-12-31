@@ -38,6 +38,9 @@ Then open a folder, connect an AI and ask for something. You can check your down
 
 - **A real workspace.** Editor, terminal, Git, pull requests and a browser, next to the chat.
 - **The last word.** By default, changes wait for your approval, new commands ask first, and you can go back to an earlier point.
+- **Skills.** Write down how you want a task done, once, and use it with any AI. The skills you already have for Claude Code and Codex show up too.
+- **Agents.** A request that runs again on a schedule, or when you ask for it. The app has to be open.
+- **A queue.** Keep typing while the AI works. Your messages wait their turn, and you can edit one or move it to the front.
 - **The bill.** The cost of each answer, and a monthly limit you choose.
 - **Your choice of AI.** Claude Code, Codex, or a key from Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Groq or OpenRouter.
 - **Bob.** Leave the app alone for a minute and he draws his sword.
