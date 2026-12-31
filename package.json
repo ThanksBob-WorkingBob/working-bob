@@ -6,7 +6,7 @@
   "bin": { "bob": "bin/bob.js" },
   "files": ["bin", "ARTWORK.md"],
   "engines": { "node": ">=18" },
-  "scripts": { "test": "node --test test/*.test.js" },
+  "scripts": { "test": "node --test test/bob.test.js" },
   "keywords": ["terminal", "cli", "animation", "samurai", "test-runner", "ascii-art"],
   "license": "SEE LICENSE IN README.md"
 }
