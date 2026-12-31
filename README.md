@@ -1,4 +1,4 @@
-<p align="center"><img src="media/eyes.svg" width="120" alt="Bob's eyes"></p>
+<p align="center"><img src="media/bob-face.svg" width="120" alt="Bob's face"></p>
 
 <h1 align="center">Working Bob</h1>
 
