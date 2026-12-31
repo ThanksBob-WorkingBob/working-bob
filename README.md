@@ -5,8 +5,12 @@
 <p align="center">Don't pick an AI. Pick the best diff.</p>
 
 <p align="center">
-  <a href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/WorkingBob-Beta-Windows-en.exe"><b>Windows</b></a> ·
-  <a href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/WorkingBob-Beta-Linux-en.deb"><b>Linux</b></a> ·
+  <a href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/WorkingBob-Beta-Windows-en.exe"><img src="media/download-windows.svg" height="46" alt="Download for Windows"></a>&nbsp;
+  <a href="https://github.com/ThanksBob-WorkingBob/workingbob-appPC/releases/latest/download/WorkingBob-Beta-Linux-en.deb"><img src="media/download-linux.svg" height="46" alt="Download for Linux"></a>
+</p>
+
+<p align="center">
+  <a href="#install">How to install</a> ·
   <a href="https://thanksbob.app/en/workingbob">Website</a> ·
   <a href="../../issues/new/choose">Ideas</a> ·
   <a href="#just-here-for-the-samurai">Samurai</a>
